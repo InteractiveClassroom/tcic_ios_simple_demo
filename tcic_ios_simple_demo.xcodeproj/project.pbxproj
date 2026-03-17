@@ -11,6 +11,11 @@
 		9EDC0291856B5F37220FF63F /* Pods_tcic_ios_simple_demo.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5CE421BFA5C5E8CAE0A13498 /* Pods_tcic_ios_simple_demo.framework */; };
 		D8EA00D56185A4B90ED28DBF /* Pods_tcic_ios_simple_demoTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E9CB9A37C9FBB652C3810D33 /* Pods_tcic_ios_simple_demoTests.framework */; };
 		E03A9D032F3CAFBC00D95B71 /* MainViewNativeViewCreator.swift in Sources */ = {isa = PBXBuildFile; fileRef = E03A9D022F3CAFBC00D95B71 /* MainViewNativeViewCreator.swift */; };
+		E04C0C542FC8C6E1006A2871 /* TCICEvaluationButtonViewCreator.swift in Sources */ = {isa = PBXBuildFile; fileRef = E04C0C532FC8C6E1006A2871 /* TCICEvaluationButtonViewCreator.swift */; };
+		E04C0C4E2FC8AA63006A2871 /* TCICOverlaySupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = E04C0C4D2FC8AA63006A2871 /* TCICOverlaySupport.swift */; };
+		E04C0C4C2FC89AC1006A2871 /* TCICMorePanelViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E04C0C4B2FC89AC1006A2871 /* TCICMorePanelViewController.swift */; };
+		E04C0C502FC8AA70006A2871 /* TCICShareSheetViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E04C0C4F2FC8AA70006A2871 /* TCICShareSheetViewController.swift */; };
+		E04C0C522FC8AA7F006A2871 /* TCICFeedbackDialogViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E04C0C512FC8AA7F006A2871 /* TCICFeedbackDialogViewController.swift */; };
 		E0D3779C2E5EDD7000F9DEA6 /* tcic_ios_simple_demoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0D3779B2E5EDD7000F9DEA6 /* tcic_ios_simple_demoApp.swift */; };
 		E0D3779E2E5EDD7000F9DEA6 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0D3779D2E5EDD7000F9DEA6 /* ContentView.swift */; };
 		E0D377A02E5EDD7100F9DEA6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E0D3779F2E5EDD7100F9DEA6 /* Assets.xcassets */; };
@@ -52,6 +57,11 @@
 		A211C8C51A70C707F98C134F /* Pods-tcic_ios_simple_demoTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-tcic_ios_simple_demoTests.release.xcconfig"; path = "Target Support Files/Pods-tcic_ios_simple_demoTests/Pods-tcic_ios_simple_demoTests.release.xcconfig"; sourceTree = "<group>"; };
 		D6798471EAFA4947903E3693 /* Pods-tcic_ios_simple_demo-tcic_ios_simple_demoUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-tcic_ios_simple_demo-tcic_ios_simple_demoUITests.debug.xcconfig"; path = "Target Support Files/Pods-tcic_ios_simple_demo-tcic_ios_simple_demoUITests/Pods-tcic_ios_simple_demo-tcic_ios_simple_demoUITests.debug.xcconfig"; sourceTree = "<group>"; };
 		E03A9D022F3CAFBC00D95B71 /* MainViewNativeViewCreator.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MainViewNativeViewCreator.swift; sourceTree = "<group>"; };
+		E04C0C532FC8C6E1006A2871 /* TCICEvaluationButtonViewCreator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TCICEvaluationButtonViewCreator.swift; sourceTree = "<group>"; };
+		E04C0C4B2FC89AC1006A2871 /* TCICMorePanelViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TCICMorePanelViewController.swift; sourceTree = "<group>"; };
+		E04C0C4D2FC8AA63006A2871 /* TCICOverlaySupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TCICOverlaySupport.swift; sourceTree = "<group>"; };
+		E04C0C4F2FC8AA70006A2871 /* TCICShareSheetViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TCICShareSheetViewController.swift; sourceTree = "<group>"; };
+		E04C0C512FC8AA7F006A2871 /* TCICFeedbackDialogViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TCICFeedbackDialogViewController.swift; sourceTree = "<group>"; };
 		E0D377982E5EDD7000F9DEA6 /* tcic_ios_simple_demo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = tcic_ios_simple_demo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		E0D3779B2E5EDD7000F9DEA6 /* tcic_ios_simple_demoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = tcic_ios_simple_demoApp.swift; sourceTree = "<group>"; };
 		E0D3779D2E5EDD7000F9DEA6 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -150,6 +160,11 @@
 			isa = PBXGroup;
 			children = (
 				E03A9D022F3CAFBC00D95B71 /* MainViewNativeViewCreator.swift */,
+				E04C0C532FC8C6E1006A2871 /* TCICEvaluationButtonViewCreator.swift */,
+				E04C0C4D2FC8AA63006A2871 /* TCICOverlaySupport.swift */,
+				E04C0C4B2FC89AC1006A2871 /* TCICMorePanelViewController.swift */,
+				E04C0C4F2FC8AA70006A2871 /* TCICShareSheetViewController.swift */,
+				E04C0C512FC8AA7F006A2871 /* TCICFeedbackDialogViewController.swift */,
 				E0D377C52E5F01A700F9DEA6 /* tcic-ios-simple-demo-Info.plist */,
 				E0D3779B2E5EDD7000F9DEA6 /* tcic_ios_simple_demoApp.swift */,
 				E0D3779D2E5EDD7000F9DEA6 /* ContentView.swift */,
@@ -466,6 +481,11 @@
 			files = (
 				E0ED1E0F2E7014C7007F5A48 /* TCICRequest.swift in Sources */,
 				E03A9D032F3CAFBC00D95B71 /* MainViewNativeViewCreator.swift in Sources */,
+				E04C0C542FC8C6E1006A2871 /* TCICEvaluationButtonViewCreator.swift in Sources */,
+				E04C0C4E2FC8AA63006A2871 /* TCICOverlaySupport.swift in Sources */,
+				E04C0C4C2FC89AC1006A2871 /* TCICMorePanelViewController.swift in Sources */,
+				E04C0C502FC8AA70006A2871 /* TCICShareSheetViewController.swift in Sources */,
+				E04C0C522FC8AA7F006A2871 /* TCICFeedbackDialogViewController.swift in Sources */,
 				E0D3779E2E5EDD7000F9DEA6 /* ContentView.swift in Sources */,
 				E0D3779C2E5EDD7000F9DEA6 /* tcic_ios_simple_demoApp.swift in Sources */,
 				E0ED1E0D2E70108D007F5A48 /* WizardUIComponents.swift in Sources */,

@@ -1,5 +1,5 @@
 PODS:
-  - tcic_ios (1.2.7):
+  - tcic_ios (1.3.0):
     - TXIMSDK_Plus_iOS_XCFramework (= 8.8.7373)
     - TXLiteAVSDK_Professional_Player_Premium (~> 13.1)
   - TXIMSDK_Plus_iOS_XCFramework (8.8.7373)
@@ -8,7 +8,7 @@ PODS:
   - TXLiteAVSDK_Professional_Player_Premium/Professional (13.1.20476)
 
 DEPENDENCIES:
-  - tcic_ios (from `https://ios.qcloudclass.com/1.2.7/tcic_ios.podspec`)
+  - tcic_ios (from `https://ios.qcloudclass.com/1.3.0/tcic_ios.podspec`)
 
 SPEC REPOS:
   trunk:
@@ -17,13 +17,13 @@ SPEC REPOS:
 
 EXTERNAL SOURCES:
   tcic_ios:
-    :podspec: https://ios.qcloudclass.com/1.2.7/tcic_ios.podspec
+    :podspec: https://ios.qcloudclass.com/1.3.0/tcic_ios.podspec
 
 SPEC CHECKSUMS:
-  tcic_ios: e34ae3ae4c94a19847a85b6a3ba50a8dab5ddd82
+  tcic_ios: dc1c9f515b5199125ef961f55e46643e6472e8bb
   TXIMSDK_Plus_iOS_XCFramework: a99356b102d4c47ee1c60fa91837d7efb0f8f83d
   TXLiteAVSDK_Professional_Player_Premium: 8cc02ce116c753b2afb22e003e5213ced1cc983c
 
-PODFILE CHECKSUM: 0ffe14b223b738d62eb74099ad22eddeb950d8de
+PODFILE CHECKSUM: 2cfed2b8ed5a2d7a86759d97f5a8f4e88e5d2879
 
 COCOAPODS: 1.16.2

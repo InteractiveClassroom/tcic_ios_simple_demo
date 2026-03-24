@@ -47,6 +47,9 @@ struct ContentView: View {
             print("class started")
             TCICManager.shared.updateMainViewComponentConfig(nil)
         }
+        callback.onClassEndDialogRequestedBlock = { closeClass in
+            presentClassEndDialog(closeClass: closeClass)
+        }
         uiEventHandler.onSwitchLayoutOrientation = {
             print("switchLayoutOrientation button clicked!")
             TCICManager.shared.switchLayoutOrientation()
@@ -211,6 +214,27 @@ struct ContentView: View {
         let feedbackDialog = TCICFeedbackDialogViewController(context: context)
         feedbackDialog.modalPresentationStyle = .overFullScreen
         presenter.present(feedbackDialog, animated: false)
+    }
+
+    private func presentClassEndDialog(closeClass: @escaping () -> Void) {
+        guard
+            let windowScene = UIApplication.shared.connectedScenes.first as? UIWindowScene,
+            let presenter = windowScene.windows.first?.rootViewController?.topMostPresentedViewController()
+        else {
+            print("[TCIC] Missing presenter for class end dialog")
+            closeClass()
+            return
+        }
+        let alert = UIAlertController(
+            title: "结束课堂",
+            message: "确定要结束当前课堂吗？结束后所有学生将被移出课堂。",
+            preferredStyle: .alert
+        )
+        alert.addAction(UIAlertAction(title: "取消", style: .cancel))
+        alert.addAction(UIAlertAction(title: "结束课堂", style: .destructive) { _ in
+            closeClass()
+        })
+        presenter.present(alert, animated: true)
     }
 
     private var headerMoreButtonBuilderJson: String {
